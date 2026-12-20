@@ -40,4 +40,4 @@ Copy `custom_components/lightweight_windows_control` into your Home Assistant
 
 ## License
 
-See the daemon repositories.
+MIT – see [LICENSE](LICENSE).
