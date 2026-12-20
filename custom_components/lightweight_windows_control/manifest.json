@@ -1,6 +1,6 @@
 {
   "domain": "lightweight_windows_control",
-  "name": "Lightweight Windows Desktop Control",
+  "name": "Lightweight Desktop Control",
   "codeowners": [
     "@felix-sharky"
   ],

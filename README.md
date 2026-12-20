@@ -22,7 +22,7 @@ Per configured device:
 ## Installation via HACS
 
 1. In Home Assistant open **HACS → ⋮ → Custom repositories**.
-2. Add `https://github.com/felix-sharky/homeassistant-desktop-control` with type **Integration**.
+2. Add `https://github.com/felix-sharky/homeassistant-desktop-control` with type **Integration**. (Home Assistant 2024.1 or newer, HACS installed.)
 3. Search for **Lightweight Desktop Control**, download it and restart Home Assistant.
 
 ### Manual installation
@@ -32,7 +32,7 @@ Copy `custom_components/lightweight_windows_control` into your Home Assistant
 
 ## Setup
 
-**Settings → Devices & services → Add integration → Lightweight Windows Desktop Control**, then enter:
+**Settings → Devices & services → Add integration → Lightweight Desktop Control**, then enter:
 
 - **Host** – hostname/IP of the machine running the daemon
 - **Port** – default `8080`
