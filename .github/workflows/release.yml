@@ -1,0 +1,39 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Publish GitHub Release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set manifest version from tag
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          python3 - "$version" <<'PY'
+          import json, sys
+          p = "custom_components/lightweight_windows_control/manifest.json"
+          m = json.load(open(p))
+          m["version"] = sys.argv[1]
+          json.dump(m, open(p, "w"), indent=2)
+          open(p, "a").write("\n")
+          PY
+
+      - name: Create integration zip
+        run: |
+          cd custom_components/lightweight_windows_control
+          zip -r ../../lightweight_windows_control.zip .
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: lightweight_windows_control.zip
+          generate_release_notes: true
+          fail_on_unmatched_files: true

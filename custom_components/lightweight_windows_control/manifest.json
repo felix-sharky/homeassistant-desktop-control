@@ -1,0 +1,13 @@
+{
+  "domain": "lightweight_windows_control",
+  "name": "Lightweight Windows Desktop Control",
+  "codeowners": [
+    "@felix-sharky"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/felix-sharky/homeassistant-desktop-control",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/felix-sharky/homeassistant-desktop-control/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
